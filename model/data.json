@@ -1,0 +1,9 @@
+{
+    "tables": [
+        { "tableName": "Table1", "status": 1, "lastModified": "10-12-2025" },
+        { "tableName": "Table2", "status": 0, "lastModified": "21-12-2025" },
+        { "tableName": "Table3", "status": 1, "lastModified": "20-12-2025" },
+        { "tableName": "Table4", "status": 0, "lastModified": "12-12-2025" },
+        { "tableName": "Table5", "status": 0, "lastModified": "12-12-2025" }
+    ]
+}

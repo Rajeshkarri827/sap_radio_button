@@ -1,0 +1,58 @@
+<mvc:View
+    controllerName="naruto.radiobutton.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:layout="sap.ui.layout.form"
+    xmlns:core="sap.ui.core">
+
+    <Page id="page" title="Tables List">
+        <layout:Form id="form" editable="true" layout="ResponsiveGridLayout">
+
+            <layout:formContainers>
+                
+                <layout:FormContainer id="_IDGenFormContainer" binding="{/tables}">
+
+                    <layout:formElements>
+
+                         <layout:FormElement id="_IDGenFormElement1">
+                            <layout:label>
+                                <Label id="_IDGenLabel" text="Table Name" />
+                            </layout:label>
+                            <layout:fields>
+                                <Text id="_IDGenText" text="{tableName}" />
+                            </layout:fields>
+                        </layout:FormElement>
+
+                        <layout:FormElement id="_IDGenFormElement2">
+                            <layout:label>
+                                <Label id="_IDGenLabel1" text="Status" />
+                            </layout:label>
+                            <layout:fields>
+                                <RadioButtonGroup id="_IDGenRadioButtonGroup" columns="2" selectedIndex="{status}">
+                                    <buttons>
+                                        <RadioButton id="_IDGenRadioButton" text="Yes" />
+                                        <RadioButton id="_IDGenRadioButton1" text="No" />
+                                    </buttons>
+                                </RadioButtonGroup>
+                            </layout:fields>
+                        </layout:FormElement>
+
+                        <layout:FormElement id="_IDGenFormElement3">
+                            <layout:label>
+                                <Label id="_IDGenLabel2" text="Last Modified" />
+                            </layout:label>
+                            <layout:fields>
+                                <Text id="_IDGenText1" text="{lastModified}" />
+                            </layout:fields>
+                        </layout:FormElement>
+
+                    </layout:formElements>
+
+                </layout:FormContainer>
+
+            </layout:formContainers>
+
+        </layout:Form>
+    </Page>
+
+</mvc:View>
